@@ -149,10 +149,9 @@ Analyse loan portfolio insights
 
 👤 Author
 
-Ajay Jakkula
-MSc Finance – Cardiff University
+Pratham Verma
+Btech CSE – Haridwar University
 Data Analytics | Business Intelligence | Finance Analytics
-📍 United Kingdom
 
 ⭐ If you like this project
 Give it a ⭐ and feel free to connect!
